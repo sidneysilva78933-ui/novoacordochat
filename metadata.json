@@ -1,0 +1,6 @@
+{
+  "name": "Serasa Limpa Nome - Presell",
+  "description": "Página presell idêntica ao Serasa Limpa Nome para negociação de dívidas com até 99% de desconto com botão direto de consulta.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
